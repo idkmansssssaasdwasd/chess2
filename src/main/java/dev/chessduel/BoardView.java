@@ -318,7 +318,7 @@ final class BoardView {
                     renderSide();
                 }
             }
-            case 6 -> Bukkit.getScheduler().runTask(plugin, player::closeInventory);
+            case 6 -> Bukkit.getScheduler().runTask(plugin, () -> player.closeInventory());
             default -> {
             }
         }
