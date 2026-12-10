@@ -1,0 +1,12 @@
+# Board look (any *_STAINED_GLASS_PANE or other item works).
+board:
+  light-square: WHITE_STAINED_GLASS_PANE
+  dark-square: GREEN_STAINED_GLASS_PANE   # chess.com green
+  move-hint: MAGENTA_STAINED_GLASS_PANE   # the "slight change": purple hints instead of yellow dots
+  last-move: ORANGE_STAINED_GLASS_PANE
+
+invite-expire-seconds: 60
+first-move-timeout-seconds: 60   # match is aborted if a side doesn't make its first move
+disconnect-forfeit-seconds: 60   # a player offline this long loses
+
+count-bot-games-in-rankings: true
